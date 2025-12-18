@@ -1,0 +1,2 @@
+To enter Service Mode, press and hold Start and Cancel for 3 seconds.
+Firmware Code: HEX 1A2B3C

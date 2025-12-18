@@ -1,0 +1,32 @@
+[
+  {
+    "Agent": "Value_Hunter",
+    "Source File": "en00438ls_NEW DISHWASHER RANGE-ENTRY H20_v070624.pdf",
+    "Category": "NTC Chart",
+    "Value Context": "as the temperature varies the Ohmic value changes."
+  },
+  {
+    "Agent": "Value_Hunter",
+    "Source File": "en00448ls_NEW DISHWASHER H20 MID RANGE_v170124.pdf",
+    "Category": "NTC Chart",
+    "Value Context": "Coefficient), as the temperature varies the Ohmic value changes."
+  },
+  {
+    "Agent": "Value_Hunter",
+    "Source File": "en00473ls_NEW DISHWASHER H20 HIGH RANGE_V170124.pdf",
+    "Category": "NTC Chart",
+    "Value Context": "Coefficient), as the temperature varies the Ohmic value changes."
+  },
+  {
+    "Agent": "Value_Hunter",
+    "Source File": "en00478ls_NEW SUPER ENTRY RANGE DISHWASHER H20_V170124.pdf",
+    "Category": "NTC Chart",
+    "Value Context": "as the temperature varies the Ohmic value changes."
+  },
+  {
+    "Agent": "Value_Hunter",
+    "Source File": "en00508ls_NEW H20 SUPERHIGH RANGE.pdf",
+    "Category": "NTC Chart",
+    "Value Context": "Coefficient), as the temperature varies the Ohmic value changes."
+  }
+]
